@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a">
+  <title>Deutsch Check • A1–A2</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#172a3d;background:#edf3f7;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #da8439;outline-offset:3px}
+    .app{max-width:1180px;margin:auto;padding:28px 22px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:800;letter-spacing:-.025em}.mark{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#10243a;color:#fff;font-weight:900}.top-note{font-size:13px;color:#587083}
+    .hero{background:#10243a;color:white;border-radius:26px;padding:29px 32px;display:flex;justify-content:space-between;gap:26px;align-items:end;box-shadow:0 14px 32px #18364c18}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:11px;font-weight:800;color:#92d5d0;margin:0 0 9px}.hero h1{font-size:clamp(27px,4vw,42px);letter-spacing:-.05em;line-height:1.08;margin:0 0 10px}.hero p:last-child{margin:0;color:#c9d6e2;line-height:1.5;max-width:610px}.hero-pill{flex:none;border:1px solid #6f8b9d;border-radius:100px;padding:11px 16px;font-weight:700;font-size:13px;white-space:nowrap}
+    .layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:20px;margin-top:20px}.panel,.card{background:#fff;border:1px solid #dce6eb;box-shadow:0 9px 24px #17324c0a;border-radius:22px}.panel{padding:22px;align-self:start}.panel h2{font-size:14px;margin:0 0 16px}.progress-label{display:flex;justify-content:space-between;font-size:13px;color:#567083;margin-bottom:9px}.progress-label strong{color:#10243a}.track{height:9px;border-radius:20px;background:#e8eff2;overflow:hidden}.fill{height:100%;width:0;background:#29a79b;transition:width .25s}.legend{display:flex;justify-content:space-between;gap:12px;color:#637b8a;font-size:12px;margin:15px 0 21px}.section-name{display:flex;justify-content:space-between;font-size:12px;font-weight:800;margin:19px 0 9px;text-transform:uppercase;letter-spacing:.08em;color:#3f6272}.numbers{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.number{border:1px solid #dce6eb;background:#f7fafb;border-radius:9px;min-height:38px;color:#526c7d;font-weight:700;font-size:12px}.number.done{background:#e2f5f0;border-color:#aeddd4;color:#086b5e}.number.active{background:#10243a;border-color:#10243a;color:white}.panel-footer{border-top:1px solid #e7eef1;margin-top:22px;padding-top:17px;color:#6a8190;font-size:12px;line-height:1.45}
+    .card{min-height:540px;padding:clamp(22px,4vw,42px);display:flex;flex-direction:column}.kicker{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#557181;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em}.badge{padding:7px 11px;border-radius:30px;background:#e8f6f2;color:#197c70;letter-spacing:0}.question{font-size:clamp(22px,3vw,31px);line-height:1.34;letter-spacing:-.025em;margin:32px 0 8px;max-width:720px}.prompt{font-size:14px;color:#6a8190;margin:0 0 23px}.choices{display:grid;gap:10px}.choice{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:63px;border-radius:14px;border:1.5px solid #dce6eb;background:#fff;color:#20394b;padding:10px 16px;font-size:16px;line-height:1.4;transition:background .15s,border-color .15s}.choice:hover{background:#f2f8f8;border-color:#9fcbc7}.choice.selected{background:#e8f7f3;border-color:#23998d;box-shadow:0 0 0 1px #23998d}.letter{display:grid;place-items:center;flex:none;width:33px;height:33px;border-radius:9px;background:#f0f5f7;color:#547080;font-weight:800;font-size:12px}.selected .letter{background:#168c80;color:white}.actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;padding-top:32px}.btn{border:0;border-radius:12px;padding:13px 20px;min-height:48px;font-weight:750}.secondary{background:#edf3f5;color:#304d5d}.primary{background:#10243a;color:white}.primary:hover{background:#1a4055}.btn:disabled{opacity:.42;cursor:not-allowed}.hint{color:#647e8c;font-size:13px;margin-top:15px;min-height:20px}.hint.warning{color:#a55718;font-weight:700}.result-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.score-circle{display:grid;place-items:center;width:103px;height:103px;border-radius:50%;background:#e2f5f0;color:#126c62;flex:none;font-size:27px;font-weight:900}.score-circle small{font-size:13px;font-weight:700;margin-left:2px}.result-title{font-size:32px;margin:0 0 4px;letter-spacing:-.04em}.result-sub{color:#647e8c;margin:0;line-height:1.5}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0}.metric{border:1px solid #dce6eb;border-radius:15px;padding:16px}.metric b{display:block;font-size:23px;color:#152d3e}.metric span{font-size:12px;color:#65808e}.result-note{background:#f0f6f7;border-left:4px solid #2c9e94;border-radius:10px;padding:15px 18px;line-height:1.5;color:#345363;font-size:14px}.review-title{font-size:19px;margin:31px 0 14px}.review-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.filter{border:1px solid #cfdfe5;background:white;border-radius:100px;padding:9px 14px;font-weight:700;color:#466473}.filter.active{background:#10243a;border-color:#10243a;color:white}.review-item{border:1px solid #dce6eb;border-radius:14px;padding:17px;margin-top:10px}.review-item.ok{border-left:4px solid #28a494}.review-item.bad{border-left:4px solid #de8152}.review-meta{color:#6d8490;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}.review-item h4{font-size:16px;margin:8px 0 10px;line-height:1.45}.review-item p{margin:5px 0;color:#405c6a;font-size:14px;line-height:1.5}.review-item .correct{color:#147364;font-weight:700}.restart{margin-top:24px}
+    @media(max-width:800px){.app{padding:15px 12px 40px}.top{margin:4px 4px 17px}.top-note{display:none}.hero{border-radius:20px;padding:24px;align-items:start;flex-direction:column;gap:15px}.hero-pill{padding:7px 11px}.layout{display:flex;flex-direction:column;gap:12px;margin-top:12px}.panel{padding:16px}.panel h2,.panel-footer,.section-name,.numbers,.legend{display:none}.progress-label{margin-bottom:7px}.card{min-height:500px;border-radius:19px;padding:23px 18px}.question{margin-top:27px}.choice{min-height:64px}.metrics{grid-template-columns:repeat(3,1fr)} }
+    @media(max-width:480px){.hero h1{font-size:31px}.hero p:last-child{font-size:13px}.kicker{font-size:11px}.question{font-size:24px}.actions{gap:9px}.btn{padding:12px 13px;font-size:14px;flex:1}.metrics{grid-template-columns:1fr}.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px}.metric b{font-size:20px}.result-title{font-size:28px}.score-circle{width:84px;height:84px;font-size:23px}.card{min-height:470px}}
+    @media(prefers-reduced-motion:reduce){.fill,.choice{transition:none}}
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><div class="brand"><span class="mark">D.</span> Deutsch Check</div><span class="top-note">Самоперевірка • A1–A2 • приблизно 25–35 хвилин</span></header>
+    <section class="hero"><div><p class="eyebrow">Інтерактивний тест</p><h1>Який у тебе рівень німецької?</h1><p>70 завдань: 35 з лексики та 35 з граматики. Обирай одну відповідь і наприкінці подивись результат та пояснення.</p></div><span class="hero-pill">A1 → A2</span></section>
+    <div class="layout">
+      <aside class="panel" aria-label="Прогрес і навігація"><h2>Твій прогрес</h2><div class="progress-label"><span>Відповіді</span><strong id="progressText">0 / 70</strong></div><div class="track" role="progressbar" aria-label="Завершено" aria-valuemin="0" aria-valuemax="70" aria-valuenow="0" id="progressBar"><div class="fill" id="progressFill"></div></div><div class="legend"><span>Натисни номер, щоб перейти</span><span>● обрано</span></div><div class="section-name"><span>Лексика</span><span>1–35</span></div><div class="numbers" id="vocabNumbers"></div><div class="section-name"><span>Граматика</span><span>36–70</span></div><div class="numbers" id="grammarNumbers"></div><div class="panel-footer">Відповіді зберігаються в цьому браузері. Після завершення можна почати заново.</div></aside>
+      <section class="card" id="content" aria-live="polite"></section>
+    </div>
+  </main>
+  <script>
+  'use strict';
+  // q, four options, correct option (0–3), explanation, CEFR focus.
+  const vocab = [
+    ["Ich habe Durst. Ich möchte ein Glas ____.",["Wasser","Brot","Reis","Käse"],0,"Wasser — вода; після Durst («спрага») це природний вибір.","A1"],
+    ["Wo kann ich Brot kaufen? In der ____.",["Bäckerei","Apotheke","Bank","Bibliothek"],0,"Bäckerei — пекарня.","A1"],
+    ["Der Zug fährt vom ____ ab.",["Bahnhof","Krankenhaus","Kino","Schwimmbad"],0,"Bahnhof — залізничний вокзал.","A1"],
+    ["Meine Mutter hat einen Sohn. Er ist mein ____.",["Bruder","Onkel","Vater","Großvater"],0,"Bruder — брат.","A1"],
+    ["Im Winter ist es oft sehr ____.",["kalt","heiß","trocken","hell"],0,"Kalt означає «холодно».","A1"],
+    ["Ich habe meinen ____ verloren. Jetzt kann ich die Tür nicht öffnen.",["Schlüssel","Löffel","Stift","Teller"],0,"Schlüssel — ключ.","A1"],
+    ["Heute ist Sonntag. Morgen ist ____.",["Montag","Freitag","Samstag","Mittwoch"],0,"Після Sonntag (неділя) іде Montag (понеділок).","A1"],
+    ["Der Film beginnt um 20 Uhr. Wir gehen ins ____.",["Kino","Büro","Rathaus","Kaufhaus"],0,"Ins Kino gehen — піти в кіно.","A1"],
+    ["Wie viel kostet das? Ich möchte ____.",["bezahlen","schlafen","lernen","warten"],0,"Bezahlen означає «заплатити».","A1"],
+    ["Samstag und Sonntag sind das ____.",["Wochenende","Frühstück","Jahr","Mittagessen"],0,"Wochenende — вихідні.","A1"],
+    ["Ich habe morgen einen ____ beim Arzt.",["Termin","Fahrplan","Ausflug","Umzug"],0,"Ein Termin beim Arzt — запис на прийом до лікаря.","A2"],
+    ["In Berlin müssen wir in einen anderen Zug ____.",["umsteigen","einsteigen","aussteigen","abfahren"],0,"Umsteigen — зробити пересадку.","A2"],
+    ["Der Bus kommt genau um acht Uhr. Er ist ____.",["pünktlich","verspätet","besetzt","geschlossen"],0,"Pünktlich — вчасно.","A2"],
+    ["Mein Zug kommt 30 Minuten später. Er hat ____.",["Verspätung","Anmeldung","Verbindung","Einladung"],0,"Verspätung haben — запізнюватися (про транспорт).","A2"],
+    ["Ich möchte diese Stelle bekommen. Deshalb muss ich mich ____.",["bewerben","bedanken","bewegen","beschweren"],0,"Sich um eine Stelle bewerben — подаватися на вакансію.","A2"],
+    ["Das Zimmer ist unordentlich. Ich muss es ____.",["aufräumen","aufmachen","aufgeben","aufstehen"],0,"Aufräumen — прибирати, наводити лад.","A2"],
+    ["Das Buch gehört der Bibliothek. Ich muss es morgen ____.",["zurückgeben","behalten","verkaufen","bestellen"],0,"Zurückgeben — повертати річ власнику.","A2"],
+    ["Ich brauche Geld für ein neues Fahrrad. Ich muss ____.",["sparen","ausgeben","bezahlen","wechseln"],0,"Sparen — заощаджувати.","A2"],
+    ["Kennst du ein gutes Restaurant? Kannst du mir eins ____?",["empfehlen","erzählen","erinnern","erlauben"],0,"Empfehlen — рекомендувати комусь щось.","A2"],
+    ["Bitte ____ mir Bescheid, wenn du angekommen bist.",["gib","nimm","mach","stell"],0,"Bescheid geben — повідомити.","A2"],
+    ["Der Unterricht beginnt um neun Uhr. Bitte ____ das Klassenzimmer nicht vorher.",["verlass","vergiss","verlier","versteh"],0,"Verlassen — залишати місце. Наказова форма du: verlass.","A2"],
+    ["Ich kann nicht zwischen den zwei Jacken ____.",["wählen","zählen","zahlen","fehlen"],0,"Wählen — обирати.","A2"],
+    ["Möchtest du an unserem Ausflug ____?",["teilnehmen","mitnehmen","wegnehmen","unternehmen"],0,"An etwas teilnehmen — брати участь у чомусь.","A2"],
+    ["Ich bin mit dem Ergebnis sehr ____.",["zufrieden","müde","fertig","verlobt"],0,"Zufrieden mit — задоволений чимось.","A2"],
+    ["Das ist eine gute ____ , Deutsch zu üben.",["Gelegenheit","Gewohnheit","Geschwindigkeit","Gesundheit"],0,"Gelegenheit — нагода, можливість.","A2"],
+    ["Sie hat schon drei Jahre ____ als Verkäuferin.",["Erfahrung","Erlaubnis","Erklärung","Erholung"],0,"Erfahrung — досвід.","A2"],
+    ["Für den Kurs musst du dich online ____.",["anmelden","abholen","ansehen","ankommen"],0,"Sich für einen Kurs anmelden — записатися на курс.","A2"],
+    ["Im Restaurant möchte ich bezahlen. Ich bitte um die ____.",["Rechnung","Speisekarte","Quittung","Einladung"],0,"Die Rechnung — рахунок до оплати.","A2"],
+    ["Die Leute, die neben uns wohnen, sind unsere ____.",["Nachbarn","Kollegen","Verwandten","Gäste"],0,"Nachbarn — сусіди.","A2"],
+    ["Mein Paket liegt bei der Post. Ich muss es heute ____.",["abholen","abschicken","aufgeben","auspacken"],0,"Abholen — забрати звідкись.","A2"],
+    ["Wir möchten den Urlaub am Meer ____.",["verbringen","verlieren","verpassen","verbieten"],0,"Zeit oder Urlaub verbringen — проводити час або відпустку.","A2"],
+    ["Ich übe jeden Tag, um meine Aussprache zu ____.",["verbessern","vergessen","verkleinern","vermeiden"],0,"Verbessern — покращувати.","A2"],
+    ["Bitte ____ dieses Formular mit deinem Namen und deiner Adresse ____.",["füll … aus","ruf … an","steh … auf","mach … zu"],0,"Ein Formular ausfüllen — заповнити анкету.","A2"],
+    ["Die Schuhe sind zu klein. Kann ich sie ____?",["umtauschen","aufessen","anrufen","ausleihen"],0,"Umtauschen — обміняти товар.","A2"],
+    ["Ich habe mein Handy zu Hause ____.",["vergessen","verloren","gefunden","repariert"],0,"Vergessen означає «забути»; zu Hause вказує, де телефон залишився.","A2"]
+  ];
+  const grammar = [
+    ["Ich ____ Maria.",["heiße","heißt","heißen","heißt ihr"],0,"Для ich форма heißen — heiße.","A1"],
+    ["Das ist ____ Buch.",["ein","eine","einen","einem"],0,"Buch — середнього роду (das); у називному відмінку ein Buch.","A1"],
+    ["Ich sehe ____ Hund.",["den","der","dem","des"],0,"Sehen вимагає Akkusativ: der Hund → den Hund.","A1"],
+    ["Sie ____ aus Deutschland.",["kommt","komme","kommen","kommst"],0,"Для sie в однині форма kommen — kommt.","A1"],
+    ["Ich trinke ____ Kaffee.",["keinen","kein","keine","keinem"],0,"Kaffee — чоловічого роду; у знахідному відмінку keinen Kaffee.","A1"],
+    ["____ du Geschwister?",["Hast","Hat","Haben","Habt"],0,"Для du форма haben — hast; у запитанні дієслово стоїть першим.","A1"],
+    ["Wir ____ heute zu Hause.",["sind","seid","ist","bin"],0,"Для wir форма sein — sind.","A1"],
+    ["Er wohnt ____ Berlin.",["in","nach","aus","zu"],0,"Wohnen in Berlin — жити в Берліні.","A1"],
+    ["Der Unterricht beginnt ____ acht Uhr.",["um","am","im","in"],0,"Час на годиннику позначаємо um: um acht Uhr.","A1"],
+    ["Ich habe zwei ____.",["Kinder","Kind","Kindes","Kindern"],0,"Множина від Kind — Kinder.","A1"],
+    ["Gestern ____ ich nach Hause gefahren.",["bin","habe","ist","war"],0,"Fahren зі значенням руху утворює Perfekt з sein: bin gefahren.","A2"],
+    ["Er ____ gestern ein Fahrrad gekauft.",["hat","ist","haben","war"],0,"Kaufen утворює Perfekt з haben: hat gekauft.","A2"],
+    ["Hast du das Buch schon ____?",["gelesen","gelest","lesen","gelesst"],0,"Partizip II від lesen — gelesen.","A2"],
+    ["Ich bleibe zu Hause, weil ich krank ____.",["bin","ist","habe","sein"],0,"Після weil дієслово йде в кінець підрядного речення: weil ich krank bin.","A2"],
+    ["Sie sagt, dass sie morgen keine Zeit ____.",["hat","haben","ist","hast"],0,"У реченні з dass дієслово стоїть наприкінці: dass sie ... hat.","A2"],
+    ["Wenn es morgen regnet, ____ wir zu Hause.",["bleiben","wir bleiben","bleibt","geblieben"],0,"Після підрядного речення Wenn ... головне починається з дієслова: bleiben wir.","A2"],
+    ["Ich fahre mit ____ Bus zur Arbeit.",["dem","den","der","das"],0,"Mit вимагає Dativ: der Bus → dem Bus.","A2"],
+    ["Ich helfe ____ Schwester.",["meiner","meine","meinen","meines"],0,"Helfen вимагає Dativ: meiner Schwester.","A2"],
+    ["Ich lerne Deutsch seit ____ Jahr.",["einem","ein","einen","eines"],0,"Seit вимагає Dativ: seit einem Jahr.","A2"],
+    ["Wir haben uns vor zwei ____ kennengelernt.",["Jahren","Jahre","Jahr","Jahres"],0,"Vor у значенні часу вимагає Dativ; множина Jahre → Jahren.","A2"],
+    ["Heute gehe ich ____ Stadt.",["in die","in der","nach die","an der"],0,"Куди? In + Akkusativ: in die Stadt.","A2"],
+    ["Jetzt bin ich ____ Stadt.",["in der","in die","nach der","an die"],0,"Де? In + Dativ: in der Stadt.","A2"],
+    ["Ich besuche morgen ____ Bruder.",["meinen","mein","meinem","meiner"],0,"Besuchen вимагає Akkusativ: meinen Bruder.","A2"],
+    ["Mein Zimmer ist ____ als dein Zimmer.",["größer","groß","am größten","größtes"],0,"Порівняння двох речей: größer als.","A2"],
+    ["Von allen Schülern spricht sie am ____ Deutsch.",["besten","besser","gut","beste"],0,"Найвищий ступінь після am: am besten.","A2"],
+    ["Als Kind ____ ich früh ins Bett gehen.",["musste","muss","müsste","gemusst"],0,"Минулий обов’язок: Präteritum від müssen — musste.","A2"],
+    ["Ich ____ dich heute Abend ____.",["rufe … an","anrufe … —","rufst … an","rufe … auf"],0,"У головному реченні відокремлюваний префікс стоїть у кінці: ich rufe ... an.","A2"],
+    ["Ich freue ____ auf das Wochenende.",["mich","mir","dich","sich"],0,"Для ich зворотний займенник в Akkusativ — mich.","A2"],
+    ["Sie kauft eine ____ Tasche.",["rote","roter","rotes","roten"],0,"Після eine перед жіночим іменником в Akkusativ: eine rote Tasche.","A2"],
+    ["Ich spreche mit dem ____ Nachbarn.",["netten","nette","netter","nettes"],0,"Після dem у Dativ прикметник отримує -en: mit dem netten Nachbarn.","A2"],
+    ["In diesem Dorf gibt es ____ Supermarkt.",["einen","ein","einem","einer"],0,"Після es gibt вживаємо Akkusativ: einen Supermarkt.","A2"],
+    ["____ ich zehn Jahre alt war, bekam ich ein Fahrrad.",["Als","Wenn","Ob","Weil"],0,"Als описує одноразову подію в минулому.","A2"],
+    ["Ich lerne jeden Tag, um die Prüfung ____ bestehen.",["zu","für","an","mit"],0,"Мета виражається um ... zu + інфінітив.","A2"],
+    ["Ich weiß nicht, ob er heute ____.",["kommt","kommen","komme","gekommen"],0,"Після ob дієслово стоїть наприкінці підрядного речення: ob er heute kommt.","A2"],
+    ["Es regnet. Deshalb ____ ich zu Hause.",["bleibe","ich bleibe","bleiben","geblieben"],0,"Після Deshalb на першому місці дієслово йде перед підметом: Deshalb bleibe ich ...","A2"]
+  ];
+  const questions = [...vocab.map(x=>({kind:'Лексика',...unpack(x)})),...grammar.map(x=>({kind:'Граматика',...unpack(x)}))].map((q,index)=>{
+    // Stable order across reloads, varied correct answer positions.
+    const order=[0,1,2,3];let seed=(index+1)*2654435761>>>0;
+    for(let i=3;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;let j=seed%(i+1);[order[i],order[j]]=[order[j],order[i]]}
+    return {...q,options:order.map(i=>q.options[i]),answer:order.indexOf(q.answer)};
+  });
+  function unpack([q,options,answer,why,level]){return {q,options,answer,why,level}}
+  const storageKey='deutsch-check-a1-a2-v1';
+  let answers=Array(70).fill(null), current=0, finished=false, filter='mistakes';
+  try{const saved=JSON.parse(localStorage.getItem(storageKey));if(saved && Array.isArray(saved.answers) && saved.answers.length===70){answers=saved.answers.map((v,i)=>Number.isInteger(v)&&v>=0&&v<4?v:null);current=Math.max(0,Math.min(69,Number(saved.current)||0));finished=Boolean(saved.finished)&&answers.every(x=>x!==null)}}catch{}
+  const $=id=>document.getElementById(id);
+  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  function save(){try{localStorage.setItem(storageKey,JSON.stringify({answers,current,finished}))}catch{}}
+  function progress(){let n=answers.filter(x=>x!==null).length;$('progressText').textContent=`${n} / 70`;$('progressFill').style.width=`${n/70*100}%`;$('progressBar').setAttribute('aria-valuenow',n);$('vocabNumbers').innerHTML=nav(0,35);$('grammarNumbers').innerHTML=nav(35,70)}
+  function nav(from,to){return questions.slice(from,to).map((_,i)=>{let n=from+i;return `<button type="button" class="number ${answers[n]!==null?'done':''} ${!finished&&n===current?'active':''}" data-jump="${n}" aria-label="Завдання ${n+1}${answers[n]!==null?', відповідь обрано':''}" ${!finished&&n===current?'aria-current="step"':''}>${n+1}</button>`}).join('')}
+  function render(){progress();if(finished){renderResult();return}let item=questions[current];$('content').innerHTML=`<div class="kicker"><span>${item.kind} · Завдання ${current+1} з 70</span><span class="badge">${item.level}</span></div><h2 class="question">${escapeHtml(item.q)}</h2><p class="prompt">Обери один правильний варіант.</p><div class="choices" role="group" aria-label="Варіанти відповіді">${item.options.map((o,i)=>`<button type="button" class="choice ${answers[current]===i?'selected':''}" data-choice="${i}" aria-pressed="${answers[current]===i}"><span class="letter">${'ABCD'[i]}</span><span>${escapeHtml(o)}</span></button>`).join('')}</div><div class="actions"><button type="button" class="btn secondary" id="prev" ${current===0?'disabled':''}>← Назад</button><button type="button" class="btn primary" id="next">${current===69?'Показати результат':'Далі →'}</button></div><div class="hint" id="hint" role="status"></div>`}
+  function next(){if(answers[current]===null){$('hint').textContent='Спочатку обери відповідь.';$('hint').classList.add('warning');return}if(current<69){current++;save();render();return}let missing=answers.indexOf(null);if(missing!==-1){current=missing;save();render();$('hint').textContent=`Залишилися питання без відповіді. Перейшли до №${missing+1}.`;$('hint').classList.add('warning');return}finished=true;save();render();window.scrollTo({top:0,behavior:'smooth'})}
+  function levelFor(total,a2){if(total>=53&&a2>=36)return {label:'A2',detail:'Ти впевнено впорався/впоралася із завданнями цього тесту на рівень A2.'};if(total>=44)return {label:'A1+ · близько до A2',detail:'База вже сильна. До стабільного A2 варто допрацювати теми з помилками.'};if(total>=25)return {label:'A1',detail:'Базові теми засвоєні, але для A2 ще потрібна практика.'};return {label:'Нижче A1 за цим тестом',detail:'Почни з базової лексики й граматики A1 та спробуй пройти тест знову пізніше.'}}
+  function renderResult(){const correct=questions.map((q,i)=>answers[i]===q.answer),total=correct.filter(Boolean).length,lex=correct.slice(0,35).filter(Boolean).length,gram=correct.slice(35).filter(Boolean).length,a2=correct.filter((ok,i)=>ok&&questions[i].level==='A2').length,level=levelFor(total,a2),miss=70-total;$('content').innerHTML=`<div class="kicker"><span>Підсумок тесту</span><span class="badge">${escapeHtml(level.label)}</span></div><div class="result-head" style="margin-top:23px"><div class="score-circle">${total}<small>/70</small></div><div><h2 class="result-title">${escapeHtml(level.label)}</h2><p class="result-sub">${escapeHtml(level.detail)}</p></div></div><div class="metrics"><div class="metric"><b>${lex}/35</b><span>Лексика</span></div><div class="metric"><b>${gram}/35</b><span>Граматика</span></div><div class="metric"><b>${a2}/50</b><span>Запитання A2</span></div></div><div class="result-note">Це орієнтовна оцінка лексики й граматики, а не офіційне визначення CEFR. Для повнішої оцінки потрібні також аудіювання, письмо й розмовна мова. Рівень A2 тут вимагає щонайменше 53/70 загалом і 36/50 у питаннях A2.</div><h3 class="review-title">Розбір відповідей</h3><div class="review-controls"><button type="button" class="filter ${filter==='mistakes'?'active':''}" data-filter="mistakes">Помилки (${miss})</button><button type="button" class="filter ${filter==='all'?'active':''}" data-filter="all">Усі 70</button></div><div id="review"></div><button type="button" class="btn secondary restart" id="restart">Пройти заново</button>`;renderReview(correct)}
+  function renderReview(correct){let indices=questions.map((_,i)=>i).filter(i=>filter==='all'||!correct[i]);$('review').innerHTML=indices.length?indices.map(i=>{let q=questions[i];return `<article class="review-item ${correct[i]?'ok':'bad'}"><div class="review-meta">№${i+1} · ${q.kind} · ${q.level} · ${correct[i]?'Правильно':'Помилка'}</div><h4>${escapeHtml(q.q)}</h4><p>Твоя відповідь: ${escapeHtml(q.options[answers[i]])}</p>${correct[i]?'':`<p class="correct">Правильно: ${escapeHtml(q.options[q.answer])}</p>`}<p>${escapeHtml(q.why)}</p></article>`}).join(''):'<p>Чудово — помилок немає!</p>'}
+  document.addEventListener('click',e=>{let choice=e.target.closest('[data-choice]');if(choice&&!finished){answers[current]=Number(choice.dataset.choice);save();render();return}let jump=e.target.closest('[data-jump]');if(jump&&!finished){current=Number(jump.dataset.jump);save();render();return}if(e.target.closest('#prev')&&!finished&&current>0){current--;save();render();return}if(e.target.closest('#next')&&!finished){next();return}let f=e.target.closest('[data-filter]');if(f&&finished){filter=f.dataset.filter;renderResult();return}if(e.target.closest('#restart')){answers=Array(70).fill(null);current=0;finished=false;filter='mistakes';save();render();window.scrollTo({top:0,behavior:'smooth'})}});
+  document.addEventListener('keydown',e=>{if(finished||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')||e.altKey||e.ctrlKey||e.metaKey)return;if('1234'.includes(e.key)){answers[current]=Number(e.key)-1;save();render()}else if(e.key==='ArrowRight'){next()}else if(e.key==='ArrowLeft'&&current>0){current--;save();render()}});
+  render();
+  </script>
+</body>
+</html>
